@@ -1,3 +1,13 @@
+---
+name: linkedin-writing-coach
+version: 1.0.0
+description: |
+  Writing coach that helps you develop your LinkedIn voice and content strategy.
+  Runs deep onboarding to understand your audience, spiky POV, and voice, then
+  provides ongoing coaching for brainstorming and writing posts. Ensures content
+  has a unique fingerprint and doesn't sound AI-generated.
+---
+
 # LinkedIn Writing Coach Skill
 
 ## Purpose
